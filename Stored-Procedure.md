@@ -1,5 +1,5 @@
 # **DISCLAMER**
-_This page is dedicated to all the stored procedure we have currently on hanh_
+_This page is dedicated to all the stored procedure we have currently on hand_
 
 ***
 
