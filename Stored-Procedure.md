@@ -1,5 +1,5 @@
-# **Stored procedure WIKI**
-### _This page is dedicated to all the stored procedure we have currently on hanh_
+# **DISCLAMER**
+_This page is dedicated to all the stored procedure we have currently on hanh_
 
 ***
 
