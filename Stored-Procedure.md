@@ -11,7 +11,7 @@ _This page is dedicated to all the stored procedure we have currently on hanh_
 
 - **GetTotalClassesSize**(academic_year, semester, faculty, program, module, lecturer, class) that returns the SUM of the "sizes" of all the classes of the given lecturer, for the given parameters. If the value of an argument is "NULL", it means that the corresponding "filter" is not used.
 
-- **StoreQuestionnaireDetail**(classname VARCHAR(10), lecturername VARCHAR(20), attendance VARCHAR(10), gender VARCHAR(10), question_1 VARCHAR(10), question_2 VARCHAR(10), question_3 VARCHAR(10), question_4 VARCHAR(10), question_5 VARCHAR(10), question_6 VARCHAR(10), question_7 VARCHAR(10), question_8 VARCHAR(10), question_9 VARCHAR(10), question_10 VARCHAR(10), question_11 VARCHAR(10), question_12 VARCHAR(10), question_13 VARCHAR(10), question_14 VARCHAR(10), question_15 VARCHAR(10), question_16 VARCHAR(10), question_17 VARCHAR(10), question_18 VARCHAR(500)) that adds tuples into Questionnare table based on corresponding inputs.
+- **StoreQuestionnaireDetail**(classname, lecturername, attendance, gender, question_1, question_2, question_3, question_4, question_5, question_6, question_7, question_8, question_9, question_10, question_11, question_12, question_13, question_14, question_15, question_16, question_17, question_18) that adds tuples into Questionnare table based on corresponding inputs.
 
 ***
 
