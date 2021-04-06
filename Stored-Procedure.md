@@ -5,6 +5,12 @@ _This page is dedicated to all the stored procedure we have currently on hanh_
 
 ## **Stored procedure for Questionnare:**
 
+- **GetClassesInfo**(class) that returns the information of academic year, faculty, program, module, semester from corresponding class.
+
+- **GetClassesLecturer**(class) that returns the information of lecturer from corresponding class.
+
+
+
 ***
 
 ## **Stored procedure for Graph:**
