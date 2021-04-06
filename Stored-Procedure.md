@@ -1,5 +1,9 @@
 # Stored procedure WIKI
 ### This page is dedicated to all the stored procedure we have currently on hand
+## Stored procedure for Questionnare
+
+***
+
 ## Stored procedure for Graph
 
 - **GetGenders**(academic_year, semester, faculty, program, module, lecturer, class) that returns number of male and female students from corresponding parameters, If the value of an argument is "NULL", it means that the corresponding filter's not being used. **BÁCH**
