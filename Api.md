@@ -97,7 +97,7 @@ POST / answers
 
 ### Graph
 
-GET /graph/general?filter=''&cname''
+GET /graph/general?filter=''&ayname=''&sname=''&fname=''&pname=''&mname=''&lname=''&cname=''
 
 - description: get general information from questionaire's database.
 
@@ -107,10 +107,34 @@ GET /graph/general?filter=''&cname''
     - Required: true 
     - Type: String 
     - Value: "gender" or "attends"
-  - cname
-    - Required: true
-    - Type: String
-    - Description: class name
+  - - ayname
+      - Required: false
+      - Type: String 
+      - Description: academic year
+    - sname
+      - Required: false
+      - Type: String 
+      - Description: semester name
+    - fname
+      - Required: false
+      - Type: String 
+      - Description: faculty name 
+    - pname
+      - Required: false
+      - Type: String 
+      - Description: program name
+    - mname
+      - Required: false
+      - Type: String 
+      - Description: module name
+    - lname
+      - Required: false
+      - Type: String 
+      - Description: lecturer name
+    - cname
+      - Required: false
+      - Type: String 
+      - Description: class name
 
 - stored procedure: GetAttends and GetGenders
 
@@ -154,31 +178,31 @@ GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&ln
     - Value: "class", "academic_year",  "module", "lecturer", "faculty", "semester", "program".
 
   - ayname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: academic year
   - sname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: semester name
   - fname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: faculty name 
   - pname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: program name
   - mname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: module name
   - lname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: lecturer name
   - cname
-    - Required: true
+    - Required: false
     - Type: String 
     - Description: class name
 
