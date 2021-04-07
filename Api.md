@@ -92,4 +92,96 @@ POST / answers
 - store procedure: StoreQuestionnaireDetail(class_code, lecturer_code, attendance, gender, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18)
 - produce: return status code 
 - Ex: /answers
--  
+
+------
+
+### Graph
+
+GET /graph/general?filter=''&cname''
+
+- description: get general information from questionaire's database.
+
+- query parameter(s):
+
+  - filter
+    - Required: true 
+    - Type: String 
+    - Value: "gender" or "attends"
+  - cname
+    - Required: true
+    - Type: String
+    - Description: class name
+
+- stored procedure: GetAttends and GetGenders
+
+- produce: application.json 
+
+- Ex: 
+
+  - /graph/general?filter=gender&cname=001
+
+    ```json
+    {
+       "Female":"9",
+       "Male":"8",
+       "Other":"3"
+    }
+    ```
+
+  - /graph/general?filter=attends&cname=001
+
+    ```json
+    {
+       "Never":"3",
+       "Rarely":"7",
+       "Sometime":"2",
+       "Often":"5",
+       "Always":"3"
+    }
+    ```
+
+    
+
+GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&lname=''&cname=''
+
+- description: get specific resources using selector(filter)
+
+- query parameters:
+
+  - selector
+    - Required: true
+    - Type: String 
+    - Value: "class", "academic_year",  "module", "lecturer", "faculty", "semester", "program".
+
+  - ayname
+    - Required: true
+    - Type: String 
+    - Description: academic year
+  - sname
+    - Required: true
+    - Type: String 
+    - Description: semester name
+  - fname
+    - Required: true
+    - Type: String 
+    - Description: faculty name 
+  - pname
+    - Required: true
+    - Type: String 
+    - Description: program name
+  - mname
+    - Required: true
+    - Type: String 
+    - Description: module name
+  - lname
+    - Required: true
+    - Type: String 
+    - Description: lecturer name
+  - cname
+    - Required: true
+    - Type: String 
+    - Description: class name
+
+- produce: application.json
+
+- Ex:
