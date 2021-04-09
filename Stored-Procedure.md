@@ -35,6 +35,8 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **GetAcademicYearGraph**(semester, faculty, program, module, lecturer, class) that returns classes,faculty,module...from corresponding parameters If the value of an argument is "NULL", it means that the corresponding filter's not being used. 
 
+- **GetInfoGraph**(academic_year, semester, faculty, program, module, lecturer, class, **selector**)that returns lists depending on the selector. Selector can be AYName, CName, LName... If the value of an argument is "NULL", it means that the corresponding filter's not being used. when using, make sure the data of selected selector is NULL.
+
 - **GetNumberOfEachRateQ5**(academic_year, semester, faculty, program, module, lecturer, class) that returns the total number of students surveyed, an average of ratings (1 to 5), the standard deviation of ratings (1 to 5), percentage of students participating in the survey, percentage of respondents in each rating (1 to 5) of question 5 from corresponding parameters. If the value of an argument is "NULL", it means that the corresponding filter's not being used.
 
 - **GetNumberOfEachRateQ6**(academic_year, semester, faculty, program, module, lecturer, class) that returns the total number of students surveyed, an average of ratings (1 to 5), the standard deviation of ratings (1 to 5), percentage of students participating in the survey, percentage of respondents in each rating (1 to 5) of question 6 from corresponding parameters. If the value of an argument is "NULL", it means that the corresponding filter's not being used.
