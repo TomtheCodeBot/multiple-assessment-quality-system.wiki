@@ -208,4 +208,4 @@ GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&ln
 
 - produce: application.json
 
-- Ex:
+- Ex: *http://localhost:8080/PEsample/rest/graph/resources?selector=cname* =>results:[{"cname":"024"},{"cname":"025"},{"cname":"021"},{"cname":"022"},...]
