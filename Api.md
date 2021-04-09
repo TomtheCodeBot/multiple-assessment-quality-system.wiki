@@ -175,7 +175,7 @@ GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&ln
   - selector
     - Required: true
     - Type: String 
-    - Value: "class", "academic_year",  "module", "lecturer", "faculty", "semester", "program".
+    - Value: "cname", "ayname",  "mname", "lname", "fname", "sname", "pname".
 
   - ayname
     - Required: false
