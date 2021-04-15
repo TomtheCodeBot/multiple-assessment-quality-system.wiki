@@ -49,3 +49,15 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode)
 
 - **insertInfoAcademicYear**
+
+- **insertInfoFaculty**
+
+- **insertInfoProgram**
+
+- **insertInfoModule**
+
+- **insertInfoSemester**
+
+- **insertInfoClass**
+
+- **insertInfoLecturer**
