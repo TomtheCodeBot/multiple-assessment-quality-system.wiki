@@ -25,3 +25,4 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **GetQuestionGraph**(academic_year, semester, faculty, program, module, lecturer, class, **question**)that returns the total number of students surveyed, an average of ratings (1 to 5), the standard deviation of ratings (1 to 5), percentage of students participating in the survey, percentage of respondents in each rating (1 to 5) of any question you inputted from corresponding parameters. If the value of an argument is "NULL", it means that the corresponding filter's not being used. ***Example: call GetQuestionGraph('','','','','','','','Q10') gets the value for question number 10.***
 ***
+## **Stored procedure for Data Management:**
