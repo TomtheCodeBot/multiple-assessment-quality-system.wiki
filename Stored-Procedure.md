@@ -1,11 +1,11 @@
-# **DISCLAMER**
+# **DISCLAIMER**
 _This page is dedicated to all the stored procedure we have currently on hand_
 
 ***
 
-## **Stored procedure for Questionnare:**
+## **Stored procedure for Questionnaire:**
 
-- **GetClassesInfo**(class) that returns the information of academic year, faculty, program, module, semester from corresponding class.
+- **GetClassesInfo**(class) that returns the information of academic year, faculty, program, module, semester from the corresponding class.
 
 - **GetClassesLecturer**(class) that returns the information of lecturer from corresponding class.
 
@@ -17,9 +17,9 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 ## **Stored procedure for Graph:**
 
-- **GetGenders**(academic_year, semester, faculty, program, module, lecturer, class) that returns number of male and female students from corresponding parameters, If the value of an argument is "NULL", it means that the corresponding filter's not being used. 
+- **GetGenders**(academic_year, semester, faculty, program, module, lecturer, class) that returns the number of male and female students from corresponding parameters, If the value of an argument is "NULL", it means that the corresponding filter's not being used. 
 
-- **GetAttends**(academic_year, semester, faculty, program, module, lecturer, class) that returns number of students who attends the class never,rarely,sometimes, often, always from corresponding parameters, If the value of an argument is "NULL", it means that the corresponding filter's not being used. 
+- **GetAttends**(academic_year, semester, faculty, program, module, lecturer, class) that returns the number of students who attends the class never, rarely, sometimes, often, always from corresponding parameters, If the value of an argument is "NULL", it means that the corresponding filter's not being used. 
 
 - **GetInfoGraph**(academic_year, semester, faculty, program, module, lecturer, class, **selector**)that returns lists depending on the selector. Selector can be AYName, CName, LName... If the value of an argument is "NULL", it means that the corresponding filter's not being used. when using, make sure the data of selected selector is NULL. 
 ***Example:*** ```call GetInfoGraph('','','','','','','','AYName')``` gets the list of all AYName.
@@ -31,11 +31,11 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **getInfoDatabase**(parameter) that returns the Code and Name of that parameter (Academic Year, Faculty, Program, Module, Class, Lecturer, Semester)
 ***Example:*** ```call getInfoDatabase('academi_year')``` gets the AYCode and AYName.
 
-- **getInfoYearFac** that returns AFCode.
+- **getInfoYearFac** shows the id of AcaFac table for year+faculty.
 
-- **getInfoYearFacPro** that returns PFCode.
+- **getInfoYearFacPro** shows the id of AcaFacPro table for year+faculty+program.
 
-- **getInfoYearFacProMod** that returns PFCode and MCode.
+- **getInfoYearFacProMod** shows the id of AcaProMod table for year+faculty+program+module.
 
 + database implement delete function for element year, faculty, teacher... base on Code and Name
 - **deleteInfoDatabase**(parameter, Code, Name) that deletes the tuple corresponding the input parameters.
@@ -48,16 +48,17 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode)
 
-- **insertInfoAcademicYear**
+- **InsertAcademicYear**(AYCode, AYName) insert function for an academic year.
 
-- **insertInfoFaculty**
+- **InsertFaculty**(FCode, FName) insert function for a faculty.
 
-- **insertInfoProgram**
+- **InsertProgram**(PCode, PName) insert function for a program.
 
-- **insertInfoModule**
+- **InsertModule**(MCode, MName) insert function for a module.
 
-- **insertInfoSemester**
+- **InsertSemester**(SCode, SName, AYCode) insert function for a semester.
 
-- **insertInfoClass**
+- **InsertClass**(CCode, CName, Size, MCode, SCode) insert function for a class .
 
-- **insertInfoLecturer**
+- **InsertLecturer**(LCode, LName, CCode) insert function for a lecturer.
+
