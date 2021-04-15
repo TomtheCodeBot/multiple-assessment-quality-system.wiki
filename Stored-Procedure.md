@@ -28,25 +28,24 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 ***
 ## **Stored procedure for Data Management:**
 
-+ database implement 1 function for showing Name and Code of Ayear, faculty, teacher...showing their ID and Name. Input: Faculty, AY, Module ... -> Use prepared statement. 
-- **getInfoDatabase**
+- **getInfoDatabase**(parameter) that returns the Code and Name of that parameter (Academic Year, Faculty, Program, Module, Class, Lecturer, Semester)
+***Example:*** ```call getInfoDatabase('academi_year')``` gets the AYCode and AYName.
 
-+ database implement functions for showing year+faculty, year+faculty+program, year+faculty+program+module (includes the id of AcaFac for year+faculty, acafacpro for year+faculty+program, acapromod for year+faculty+program+module) 
-- **getInfoYearFac**
+- **getInfoYearFac** that returns AFCode.
 
-- **getInfoYearFacPro**
+- **getInfoYearFacPro** that returns PFCode.
 
-- **getInfoYearFacProMod**
+- **getInfoYearFacProMod** that returns PFCode and MCode.
 
 + database implement delete function for element year, faculty, teacher... base on Code and Name
-- **deleteInfoDatabase** 
+- **deleteInfoDatabase**(parameter, Code, Name) that deletes the tuple corresponding the input parameters.
+***Example:*** ```call deleteInfoDatabase('academi_year','A02012','2012',)``` delete the tuple ('A02012','2012') in Academic Year table.
 
-+ database implement delete function for connections between year+faculty, year+faculty+program, year+faculty+program+module, based on the id of the connection, AcaFac for year+faculty, acafacpro for year+faculty+program, acapromod for year+faculty+program+module
-- **deleteInfoYearFac**
 
-- **deleteInfoYearFacPro**
+- **deleteInfoYearFac**(AYCode, FCode)
 
-- **deleteInfoYearFacProMod**
+- **deleteInfoYearFacPro**(AYCode, FCode, PCode)
 
-+ database implement insert function for year, faculty, program,.. (input is a name), non link
-- **insertInfoDatabase**
+- **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode)
+
+- **insertInfoAcademicYear**
