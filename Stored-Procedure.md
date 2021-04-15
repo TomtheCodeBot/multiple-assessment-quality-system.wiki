@@ -26,3 +26,26 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **GetQuestionGraph**(academic_year, semester, faculty, program, module, lecturer, class, **question**)that returns the total number of students surveyed, an average of ratings (1 to 5), the standard deviation of ratings (1 to 5), percentage of students participating in the survey, percentage of respondents in each rating (1 to 5) of any question you inputted from corresponding parameters. If the value of an argument is "NULL", it means that the corresponding filter's not being used. ***Example: call GetQuestionGraph('','','','','','','','Q10') gets the value for question number 10.***
 ***
 ## **Stored procedure for Data Management:**
+
++ database implement 1 function for showing Name and Code of Ayear, faculty, teacher...showing their ID and Name. Input: Faculty, AY, Module ... -> Use prepared statement. 
+- **getInfoDatabase**
+
++ database implement functions for showing year+faculty, year+faculty+program, year+faculty+program+module (includes the id of AcaFac for year+faculty, acafacpro for year+faculty+program, acapromod for year+faculty+program+module) 
+- **getInfoYearFac**
+
+- **getInfoYearFacPro**
+
+- **getInfoYearFacProMod**
+
++ database implement delete function for element year, faculty, teacher... base on Code and Name
+- **deleteInfoDatabase** 
+
++ database implement delete function for connections between year+faculty, year+faculty+program, year+faculty+program+module, based on the id of the connection, AcaFac for year+faculty, acafacpro for year+faculty+program, acapromod for year+faculty+program+module
+- **deleteInfoYearFac**
+
+- **deleteInfoYearFacPro**
+
+- **deleteInfoYearFacProMod**
+
++ database implement insert function for year, faculty, program,.. (input is a name), non link
+- **insertInfoDatabase**
