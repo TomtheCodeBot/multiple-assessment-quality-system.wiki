@@ -247,7 +247,7 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "AYName":"",
        "FName":""
     }
-    ```
+```
 
 
 
