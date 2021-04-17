@@ -262,9 +262,7 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "FName":"",
        "PName":""
     }
-    ```
-
-
+```
 
 - GET: management/resources?filter=AcaFacProMod
 - return:
@@ -279,4 +277,4 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "PName":"",
        "MName":""
     }
-    ```
+```
