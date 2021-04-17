@@ -227,8 +227,7 @@ GET: management/resources?filter=infodatabase&choice={choice}
     - mode: "academic_year", "faculty","program","module",'class',"lecturer","semester"
 - return:
 
-```
-    json
+```json
     {
        "Code":"",
        "Name":""
