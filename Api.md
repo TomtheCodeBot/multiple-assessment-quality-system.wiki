@@ -226,6 +226,8 @@ GET: management/resources?filter=infodatabase&choice={choice}
     - Type: String 
     - mode: "academic_year", "faculty","program","module",'class',"lecturer","semester"
 - return:
+
+
 ```json
     {
        "Code":"",
@@ -233,8 +235,12 @@ GET: management/resources?filter=infodatabase&choice={choice}
     }
     ```
 
+
+
 - GET: management/resources?filter=AcaFac
 - return:
+
+
 ```json
     {
        "AFCode":"",
@@ -242,8 +248,13 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "FName":""
     }
     ```
+
+
+
 - GET: management/resources?filter=AcaFacPro
 - return:
+
+
 ```json
     {
        "PFCode":"",
@@ -252,8 +263,13 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "PName":""
     }
     ```
+
+
+
 - GET: management/resources?filter=AcaFacProMod
 - return:
+
+
 ```json
     {
        "PFCode":"",
