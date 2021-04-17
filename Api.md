@@ -209,3 +209,56 @@ GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&ln
 - produce: application.json
 
 - Ex: **http://localhost:8080/PEsample/rest/graph/resources?selector=cname** =>results:[{"cname":"024"},{"cname":"025"},{"cname":"021"},{"cname":"022"},...]
+------
+
+### Datamanagement
+GET: management/resources?filter={mode}
+- filter
+    - Required: true 
+    - Type: String 
+    - mode: "infodatabase", "AcaFacProMod","AcaFacPro","AcaFac"
+- when using "infodatabase":
+
+GET: management/resources?filter=infodatabase&choice={choice}
+- choice
+    - Required: true 
+    - Type: String 
+    - mode: "academic_year", "faculty","program","module",'class',"lecturer","semester"
+- return:
+```json
+    {
+       "Code":"",
+       "Name":""
+    }
+    ```
+- GET: management/resources?filter=AcaFac
+- return:
+```json
+    {
+       "AFCode":"",
+       "AYName":"",
+       "FName":""
+    }
+    ```
+- GET: management/resources?filter=AcaFacPro
+- return:
+```json
+    {
+       "PFCode":"",
+       "AYName":"",
+       "FName":"",
+       "PName":""
+    }
+    ```
+- GET: management/resources?filter=AcaFacProMod
+- return:
+```json
+    {
+       "PFCode":"",
+       "MCode":"",
+       "AYName":"",
+       "FName":"",
+       "PName":"",
+       "MName":""
+    }
+    ```
