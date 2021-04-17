@@ -212,6 +212,7 @@ GET graph/resources?selector=''&ayname=''&sname=''&fname=''&pname=''&mname=''&ln
 ------
 
 ### Datamanagement
+
 GET: management/resources?filter={mode}
 - filter
     - Required: true 
@@ -231,6 +232,7 @@ GET: management/resources?filter=infodatabase&choice={choice}
        "Name":""
     }
     ```
+
 - GET: management/resources?filter=AcaFac
 - return:
 ```json
