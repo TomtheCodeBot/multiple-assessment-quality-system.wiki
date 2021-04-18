@@ -42,23 +42,23 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 ***Example:*** ```call deleteInfoDatabase('academi_year','A02012','2012',)``` delete the tuple ('A02012','2012') in Academic Year table.
 
 
-- **deleteInfoYearFac**(AYCode, FCode)
+- **deleteInfoYearFac**(AYCode, FCode) deletes the connection between Academic Year and Faculty.
 
-- **deleteInfoYearFacPro**(AYCode, FCode, PCode)
+- **deleteInfoYearFacPro**(AYCode, FCode, PCode) deletes the connection between Academic Year, Faculty and Program.
 
-- **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode)
+- **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode) deletes the connection between Academic Year, Faculty, Program and Module.
 
-- **InsertAcademicYear**(AYCode, AYName) insert function for an academic year.
+- **InsertAcademicYear**(AYCode, AYName) insert data for an academic year.
 
-- **InsertFaculty**(FCode, FName) insert function for a faculty.
+- **InsertFaculty**(FCode, FName) insert data for a faculty.
 
-- **InsertProgram**(PCode, PName) insert function for a program.
+- **InsertProgram**(PCode, PName) insert data for a program.
 
-- **InsertModule**(MCode, MName) insert function for a module.
+- **InsertModule**(MCode, MName) insert data for a module.
 
-- **InsertSemester**(SCode, SName, AYCode) insert function for a semester.
+- **InsertSemester**(SCode, SName, AYCode) insert data for a semester.
 
-- **InsertClass**(CCode, CName, Size, MCode, SCode) insert function for a class .
+- **InsertClass**(CCode, CName, Size, MCode, SCode) insert data for a class .
 
-- **InsertLecturer**(LCode, LName, CCode) insert function for a lecturer.
+- **InsertLecturer**(LCode, LName, CCode) insert data for a lecturer.
 
