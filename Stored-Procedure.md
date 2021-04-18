@@ -65,3 +65,9 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 ***
 
 ## **Stored procedure for RBAC:**
+
+- **CheckLogin**(Login, Pass) returns true if the combination of Login and Pass is correct, otherwise returns false.
+
+- **CheckRole**(Login) returns the user name of Dean and Cordinator based on Login.
+
+- **CheckLecturer**(Login) returns the user name of Teacher based on Login
