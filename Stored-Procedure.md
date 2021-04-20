@@ -62,6 +62,12 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **InsertLecturer**(LCode, LName, CCode) insert data for a lecturer.
 
+- **InsertAcaFac**(AYCode,FCode) insert the relation between Academic year and faculty.
+
+- **InsertAcaFacPro**(AFCode,PCode) insert the relation between aca-fac relation and program.
+
+- **InsertAcaFacProMod**(PFCode,MCode) insert the relation between aca-fac-pro relation and module.
+
 ***
 
 ## **Stored procedure for RBAC:**
