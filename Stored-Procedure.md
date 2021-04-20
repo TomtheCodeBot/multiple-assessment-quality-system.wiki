@@ -48,17 +48,17 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **deleteInfoYearFacProMod**(PFCode, MCode) deletes the connection between Academic Year, Faculty, Program and Module.
 
-- **InsertAcademicYear**(AYCode, AYName) insert data for an academic year.
+- **InsertAcademicYear**(AYName) insert data for an academic year.
 
-- **InsertFaculty**(FCode, FName) insert data for a faculty.
+- **InsertFaculty**(FName) insert data for a faculty.
 
-- **InsertProgram**(PCode, PName) insert data for a program.
+- **InsertProgram**( PName) insert data for a program.
 
-- **InsertModule**(MCode, MName) insert data for a module.
+- **InsertModule**(MName) insert data for a module.
 
-- **InsertSemester**(SCode, SName, AYCode) insert data for a semester.
+- **InsertSemester**(SName, AYCode) insert data for a semester.
 
-- **InsertClass**(CCode, CName, Size, MCode, SCode) insert data for a class .
+- **InsertClass**( CName, Size, MCode, SCode) insert data for a class .
 
 - **InsertLecturer**(LCode, LName, CCode) insert data for a lecturer.
 
