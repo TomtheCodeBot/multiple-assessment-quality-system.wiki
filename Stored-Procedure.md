@@ -42,11 +42,11 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **deleteInfoDatabase**(parameter, Code, Name) that deletes the tuple corresponding the input parameters.
 ***Example:*** ```call deleteInfoDatabase('academi_year','A02012','2012',)``` delete the tuple ('A02012','2012') in Academic Year table.
 
-- **deleteInfoYearFac**(AYCode, FCode) deletes the connection between Academic Year and Faculty.
+- **deleteInfoYearFac**(AFCode) deletes the connection between Academic Year and Faculty.
 
-- **deleteInfoYearFacPro**(AYCode, FCode, PCode) deletes the connection between Academic Year, Faculty and Program.
+- **deleteInfoYearFacPro**(PFCode) deletes the connection between Academic Year, Faculty and Program.
 
-- **deleteInfoYearFacProMod**(AYCode, FCode, PCode, MCode) deletes the connection between Academic Year, Faculty, Program and Module.
+- **deleteInfoYearFacProMod**(PFCode, MCode) deletes the connection between Academic Year, Faculty, Program and Module.
 
 - **InsertAcademicYear**(AYCode, AYName) insert data for an academic year.
 
