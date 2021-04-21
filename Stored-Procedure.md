@@ -33,9 +33,9 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **GetInfoDatabase**(parameter) that returns the Code and Name of that parameter (Academic Year, Faculty, Program, Module, Class, Lecturer, Semester)
 ***Example:*** ```call getInfoDatabase('academic_year')``` gets the AYCode and AYName.
 
-- **getClassesDatabase**() Return the CCode,CName,Size,MName,SName if the existing classes.
+- **getClassesDatabase**() Return the CCode,CName,Size,MName,SName if the existing classes.(Duy)
 
-- **GetModuleForInsert**(SCode) Return MCode and MName of the Module that is in that semester.
+- **GetModuleForInsert**(SCode) Return MCode and MName of the Module that is in that semester.(Duy)
 
 - **getInfoYearFac** shows the id of AcaFac table for year+faculty.
 
@@ -72,7 +72,7 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 - **InsertAcaFacProMod**(PFCode,MCode) insert the relation between aca-fac-pro relation and module.
 
-- **ModifyClassesSize**(CCode,size) insert the class code and the size to change to, return 0 if cannot change, 1 if can.
+- **ModifyClassesSize**(CCode,size) insert the class code and the size to change to, return 0 if cannot change, 1 if can.(Duy)
 
 ***
 
