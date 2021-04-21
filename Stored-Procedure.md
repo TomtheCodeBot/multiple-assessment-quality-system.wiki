@@ -30,8 +30,12 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 
 ## **Stored procedure for Data Management:**
 
-- **getInfoDatabase**(parameter) that returns the Code and Name of that parameter (Academic Year, Faculty, Program, Module, Class, Lecturer, Semester)
-***Example:*** ```call getInfoDatabase('academi_year')``` gets the AYCode and AYName.
+- **GetInfoDatabase**(parameter) that returns the Code and Name of that parameter (Academic Year, Faculty, Program, Module, Class, Lecturer, Semester)
+***Example:*** ```call getInfoDatabase('academic_year')``` gets the AYCode and AYName.
+
+- **getClassesDatabase**() Return the CCode,CName,Size,MName,SName if the existing classes.
+
+- **GetModuleForInsert**(SCode) Return MCode and MName of the Module that is in that semester.
 
 - **getInfoYearFac** shows the id of AcaFac table for year+faculty.
 
@@ -67,6 +71,8 @@ _This page is dedicated to all the stored procedure we have currently on hand_
 - **InsertAcaFacPro**(AFCode,PCode) insert the relation between aca-fac relation and program.
 
 - **InsertAcaFacProMod**(PFCode,MCode) insert the relation between aca-fac-pro relation and module.
+
+- **ModifyClassesSize**(CCode,size) insert the class code and the size to change to, return 0 if cannot change, 1 if can.
 
 ***
 
